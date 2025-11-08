@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="assets/styles/vote.css" />
+    <!-- Шрифты -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>DermAward Uzbekistan</title>
+  </head>
+  <body>
+    <header class="nav">
+      <div class="container nav__content">
+        <div class="logo">
+          DermAward <br />
+          Uzbekistan
+          </a>
+        </div>
+
+        <nav class="nav-links">
+          <a href="https://icdvc2022.dermatology.uz/">На ICDV&C-2025</a>
+          <a href="#about">Премия</a>
+          <a href="assets/files/CV.docx">Резюме</a>
+          <a href="#winners">Претенденты</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+
+        <!-- Бургер (кнопка) -->
+        <button
+          id="burger"
+          class="burger"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+          type="button"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile menu: только ОДИН блок -->
+    <nav id="mobileMenu" class="mobile-menu" aria-hidden="true" role="menu">
+      <!-- кнопка закрыть внутри меню (чёткая, крупная) -->
+      <button
+        id="mobileClose"
+        class="mobile-close"
+        aria-label="Закрыть меню"
+        type="button"
+      >
+        ✕
+      </button>
+
+      <div class="mobile-menu-inner">
+          <a class="mobile-link" href="https://icdvc2022.dermatology.uz/">На ICDV&C-2025</a>
+        <a class="mobile-link" href="#about">ПРЕМИЯ</a>
+        <a class="mobile-link" href="assets/files/CV образец.docx">РЕЗЮМЕ</a>
+        <a class="mobile-link" href="#winners">ПРЕТЕНДЕНТЫ</a>
+        <a class="mobile-link" href="#contacts">КОНТАКТЫ</a>
+
+        <button
+          id="participateBtnMobile"
+          class="mobile-cta btn-участвовать"
+          type="button"
+        >
+          ОТПРАВИТЬ РЕЗЮМЕ
+        </button>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <video
+        class="hero-video"
+        muted
+        loop
+        autoplay
+        playsinline
+        preload="metadata"
+      >
+        <source src="assets/videos/vote.mp4" type="video/mp4" />
+        Ваш браузер не поддерживает видео.
+      </video>
+      <div class="hero-inner">
+        <div class="hero-left">
+          <h1 class="title">
+            <span class="gradient-text">НАГРАЖДЕНИЕ</span>
+            <small>ДЕРМАТОЛОГОВ, КОСМЕТОЛОГОВ И ПЛАСТИЧЕСКИХ ХИРУРГОВ</small>
+          </h1>
+          <p class="subtitle">
+            Заяви о себе на всю страну! Прими участие в Награждении для лучших
+            врачей по Республики Узбекистан.
+          </p>
+          <p class="collegues">
+            Уважаемые коллеги! <br />
+            Начался
+            <strong
+              >первый этап конкурса по определению лучших
+              врачей-дерматовенерологов, косметологов и пластических
+              хирургов.</strong
+            ><br />
+            Если вы — дерматовенеролог, косметолог или пластический хирург,
+            который гордится своей работой, делится опытом и помогает людям —
+            расскажите о себе! <br />Заполните анкету и отправьте
+            <strong>резюме на сайте.</strong><br />
+            Комиссия выберет лучших специалистов, чьи профили будут опубликованы
+            для <strong>открытого голосования на втором этапе.</strong> <br />
+            Не упустите возможность заявить о себе и получить признание
+            профессионального сообщества!
+          </p>
+          <div class="hero-cta">
+            <button id="participateBtn" class="btn btn-primary btn-участвовать">
+              ОТПРАВИТЬ РЕЗЮМЕ
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div
+      id="modal"
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-hidden="true"
+    >
+      <div class="modal-content" role="document">
+        <h2>Подать заявку</h2>
+
+        <!-- Встроенная форма JotForm -->
+        <iframe
+          title="Форма подачи заявки"
+          src="https://form.jotform.com/253085474529061"
+          frameborder="0"
+          style="width: 100%; height: 700px; pointer-events: auto"
+          allow="camera; microphone; clipboard-read; clipboard-write;"
+          scrolling="yes"
+        ></iframe>
+
+        <button
+          id="closeModal"
+          class="close-btn"
+          aria-label="Закрыть модальное окно"
+        >
+          ✕
+        </button>
+      </div>
+    </div>
+<section class="logos">
+	<div class="mini__logo">
+		<div class="logo__bg">
+		<img src="assets/images/logos/vote/logo_O'ZDVM.png" alt="">
+		</div>
+		<p class="mini__logo-title">РСНПМЦДВиК</p>
+	</div>
+	<div class="mini__logo">
+		<div class="logo__bg">
+		<img src="assets/images/logos/vote/ozdva.png" alt="">
+		</div>
+		<p class="mini__logo-title">Ассоциация дерматовенерологов Узбекистана</p>
+	</div>
+	<div class="mini__logo">
+		<div class="logo__bg">
+		<img src="assets/images/logos/vote/plastic__recon.png" alt="">
+		</div>
+		<p class="mini__logo-title">Общество пластических хирургов Узбекистана</p>
+	</div>
+</section>
+    <main>
+      <section id="about" class="about" aria-labelledby="about-title">
+        <div class="about-inner">
+          <div class="about-left">
+            <h2 id="about-title" class="about-title">ПРЕМИЯ</h2>
+            <div class="about-text">
+              <p>
+                <strong>DermAward Uzbekistan</strong>
+                — это ежегодное национальное награждение лучших специалистов в
+                области дерматологии, косметологии и пластической хирургии
+                Республики Узбекистан.
+              </p>
+              <p style="margin-top: 12px">
+                Мы отмечаем достижения врачей, научных экспертов, клиник и
+                брендов, которые вносят значительный вклад в развитие
+                эстетической медицины страны и формируют новые стандарты
+                профессионализма и качества.
+              </p>
+              <p style="margin-top: 12px">
+                <strong>Рейтинг DermAward Uzbekistan</strong>
+                — независимый некоммерческий проект, основанный в 2025 году.
+                Оценка Претендентов проводится экспертным советом по множеству
+                критериев: от уровня медицинских услуг и инновационных подходов
+                до отзывов пациентов и научной активности специалистов.
+              </p>
+              <p style="margin-top: 12px">
+                Каждый год проходит торжественная церемония награждения
+                победителей, где собираются ведущие врачи, представители
+                профессиональных ассоциаций и лидеры индустрии красоты. Это
+                уникальное событие, объединяющее медицинское сообщество и
+                вдохновляющее на дальнейшее развитие и совершенство.
+              </p>
+              <p style="margin-top: 12px">
+                <strong>Каждая награда</strong>
+                — это признание профессионального мастерства, преданности своему
+                делу и вклада в развитие современной дерматологии, косметологии
+                и пластической хирургии Узбекистана.
+              </p>
+            </div>
+          </div>
+          <div class="about-right">
+            <img src="assets/images/prise2.png" alt="about-visual" />
+          </div>
+        </div>
+      </section>
+      <section class="afterwards">
+        <img src="assets/images/versla.png" alt="" />
+        <div class="afterwards__info">
+          <h2 class="afterwards__title">
+            Победителей по итогам голосования мы пригласим на торжественное
+            награждение, которое пройдёт 19 декабря 2025 года в ресторане
+            «VERSAL».
+          </h2>
+          <p class="afterwards__prph">
+            Это будет особенный вечер — праздник профессионализма, вдохновения и
+            признания. Гостей ждёт яркая атмосфера, музыкальные выступления
+            звёзд и чествование тех, кто делает нашу сферу лучше и красивее.
+          </p>
+        </div>
+      </section>
+      <!-- WINNERS -->
+      <section id="winners" class="winners" aria-labelledby="winners-title">
+        <div class="winners-inner">
+          <h2 id="winners-title" class="winners-title">ПРЕТЕНДЕНТЫ 2025</h2>
+          <style>
+            /* Небольшой локальный стиль для подиума (перенесите в CSS при возможности) */
+            .podium {
+              display: flex;
+              justify-content: center;
+              align-items: flex-end;
+              gap: 20px;
+              flex-wrap: wrap;
+              margin-top: 20px;
+            }
+
+            .rank {
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              text-align: center;
+            }
+
+            .rank img {
+              border-radius: 50%;
+              display: block;
+              object-fit: cover;
+              margin-bottom: 8px;
+              border: 3px solid #f0f0f0;
+            }
+
+            .rank .place {
+              font-weight: bold;
+              margin-bottom: 5px;
+              font-size: 0.9rem;
+            }
+
+            .rank1 img {
+              width: 120px;
+              height: 120px;
+            }
+
+            .cat-title {
+              font-weight: bold;
+              font-size: 1.1rem;
+              margin-bottom: 10px;
+              text-align: center;
+            }
+
+            .nom {
+              font-size: 0.85rem;
+              color: #777;
+              text-align: center;
+              margin-bottom: 5px;
+            }
+          </style>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">ЛУЧШИЙ ВРАЧ-КОСМЕТОЛОГ</div>
+            <div class="podium">
+              <div class="rank">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div
+                class="rank"
+                data-name="Имя Фамилия"
+                data-img="assets/images/user-default.png"
+                data-role="Косметолог-эстетист, 5 лет опыта"
+              >
+                <img src="assets/images/user-default.png" alt="" />
+                <div class="name">Имя Фамилия</div>
+              </div>
+
+              <div class="rank">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">
+              ЛУЧШИЙ КОСМЕТОЛОГ С КВАЛИФИКАЦИЕЙ "КОСМЕТИК-ЭСТЕТИСТ"
+            </div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">
+              ЛУЧШИЙ КОСМЕТОЛОГ ПО АППАРАТНОЙ КОСМЕТОЛОГИИ
+            </div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">
+              ЛУЧШИЙ КОСМЕТОЛОГ ПО ИНЪЕКЦИОННЫМ МЕТОДИКАМ
+            </div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">
+              ОТКРЫТИЕ ГОДА (НОВОЕ ИМЯ, ПЕРСПЕКТИВНЫЙ СПЕЦАЛИСТ)
+            </div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">
+              За вклад в развитие эстетической медицины
+            </div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший дерматолог года</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Ученый года</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">За вклад в развитие дерматологии</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Трихолог года</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший пластический хирург</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший молодой пластический хирург</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучшая клиника по пластической хирургии</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший пластический хирург по лицу и векам</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший пластический хирург по телу</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший пластический хирург по маммопластике</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+          <div class="category" aria-label="Лучший врач-косметолог">
+            <div class="nom">НОМИНАЦИЯ</div>
+            <div class="cat-title">Лучший пластический хирург по ринопластике</div>
+            <div class="podium">
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 4" />
+                <div class="name">Претендент 4</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 2" />
+                <div class="name">Претендент 2</div>
+              </div>
+              <div class="rank rank1">
+                <img src="assets/images/user-default.png" alt="Претендент 1" />
+                <div class="name">Претендент 1</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 3" />
+                <div class="name">Претендент 3</div>
+              </div>
+              <div class="rank ">
+                <img src="assets/images/user-default.png" alt="Претендент 5" />
+                <div class="name">Претендент 5</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Другие категории сохранены без изменений (в исходном файле) -->
+          <!-- Для краткости в этом примере оставлены основные блоки; при необходимости можно восстановить все категории в полном объёме -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contacts">
+      <div class="container">
+        <div class="footer__content">
+          <div class="box1">
+            <h2 class="footer__content-title">МЕНЮ</h2>
+            <div class="box">
+              <ul class="footer__content-list">
+                <li class="footer__content-link">
+                  <a href="#about">ПРЕМИЯ</a>
+                </li>
+                <li class="footer__content-link">
+																	<a href="#winners">ПРЕТЕНДЕНТЫ</a></li>
+                <li class="footer__content-link">
+																	<a href="assets/files/CV.docx">РЕЗЮМЕ</a></li>
+                <li class="footer__content-link">
+																	<a href="https://icdvc2022.dermatology.uz/">НА ICDV&C-2025</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="box2">
+            <h2 class="footer__content-title">КОНТАКТЫ</h2>
+            <div class="box">
+              <ul class="footer__content-list">
+                <li class="footer__content-link">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <p>niidiv@mail.ru</p>
+                </li>
+                <li class="footer__content-link">
+                  <i class="fab fa-facebook-f" aria-hidden="true"></i>
+                  <p>facebook</p>
+                </li>
+                <li class="footer__content-link">
+                  <i class="fas fa-phone" aria-hidden="true"></i>
+                  <p>+998 90 114 88 83</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="footer__content2">
+          <h2 class="footer__content2-title">
+            DermAward <br />
+            Uzbekistan
+          </h2>
+        </div>
+      </div>
+    </footer>
+    <div id="personModal" class="person-modal" aria-hidden="true">
+      <div class="person-modal-content">
+        <button id="personClose" class="person-close">✕</button>
+
+        <img id="personPhoto" src="" alt="" class="person-photo" />
+        <h3 id="personName"></h3>
+        <p id="personRole"></p>
+
+        <button id="voteBtn" class="vote-btn">Голосовать</button>
+      </div>
+    </div>
+    <script src="assets/scripts/vote.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/js/all.min.js"></script>
+
+    <script>
+      (function () {
+        const participateBtnMobile = document.getElementById(
+          "participateBtnMobile"
+        );
+
+        // modal elements (должны уже существовать в DOM)
+        const modal = document.getElementById("modal");
+        const closeModalBtn = document.getElementById("closeModal");
+
+        // safety checks
+        if (!burger || !mobileMenu) return;
+
+        function openMobileMenu() {
+          mobileMenu.classList.add("active");
+          burger.classList.add("open");
+          mobileMenu.setAttribute("aria-hidden", "false");
+          burger.setAttribute("aria-expanded", "true");
+          document.body.classList.add("modal-open"); // блокируем скролл страницы
+        }
+
+        function closeMobileMenu() {
+          mobileMenu.classList.remove("active");
+          burger.classList.remove("open");
+          mobileMenu.setAttribute("aria-hidden", "true");
+          burger.setAttribute("aria-expanded", "false");
+          document.body.classList.remove("modal-open");
+        }
+
+        burger.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (mobileMenu.classList.contains("active")) {
+            closeMobileMenu();
+          } else {
+            openMobileMenu();
+          }
+        });
+
+        // close btn inside menu
+        if (mobileClose) {
+          mobileClose.addEventListener("click", (e) => {
+            e.preventDefault();
+            closeMobileMenu();
+          });
+        }
+
+        // clicking any link closes menu
+        mobileMenu.querySelectorAll(".mobile-link").forEach((link) => {
+          link.addEventListener("click", () => closeMobileMenu());
+        });
+
+        // participate button in mobile menu should open modal
+        if (participateBtnMobile) {
+          participateBtnMobile.addEventListener("click", (e) => {
+            e.preventDefault();
+            // close mobile menu first
+            closeMobileMenu();
+
+            // open modal (if modal exists)
+            if (modal) {
+              modal.classList.add("active");
+              modal.setAttribute("aria-hidden", "false");
+              document.body.classList.add("modal-open");
+              // set focus to modal close button if exists
+              if (closeModalBtn) closeModalBtn.focus();
+            } else {
+              // fallback: if modal element not found, open native alert
+              alert("Форма недоступна. Попробуйте позже.");
+            }
+          });
+        }
+
+        // Escape to close
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") {
+            if (mobileMenu.classList.contains("active")) closeMobileMenu();
+            // модалка тоже: если есть, закрываем
+            if (modal && modal.classList.contains("active")) {
+              modal.classList.remove("active");
+              modal.setAttribute("aria-hidden", "true");
+              document.body.classList.remove("modal-open");
+            }
+          }
+        });
+
+        // Prevent scroll on touch devices when menu open (optional)
+        mobileMenu.addEventListener(
+          "touchmove",
+          function (e) {
+            if (!mobileMenu.classList.contains("active")) return;
+            // allow scroll inside menu content, but prevent body scroll
+            e.stopPropagation();
+          },
+          { passive: false }
+        );
+      })();
+      const participateBtn = document.getElementById("participateBtn");
+
+      if (participateBtn) {
+        participateBtn.addEventListener("click", (e) => {
+          e.preventDefault();
+          // открываем модалку
+          if (modal) {
+            modal.classList.add("active");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.classList.add("modal-open");
+            if (closeModalBtn) closeModalBtn.focus();
+          } else {
+            alert("Форма недоступна. Попробуйте позже.");
+          }
+        });
+      }
+
+      /*!  */
+      /*!  */
+      /*!  */
+      const modal2 = document.getElementById("person-modal");
+      const modalClose2 = document.getElementById("person-modal-close");
+
+      const imgEl = document.getElementById("person-photo");
+      const nameEl = document.getElementById("person-name");
+      const infoEl = document.getElementById("person-info");
+
+      document.querySelectorAll(".rank").forEach((card) => {
+        card.addEventListener("click", () => {
+          const name = card.dataset.name;
+          const img = card.dataset.img;
+          const info = card.dataset.info;
+
+          imgEl.src = img;
+          nameEl.textContent = name;
+          infoEl.textContent = info;
+
+          modal2.classList.add("show");
+          modal2.setAttribute("aria-hidden", "false");
+          document.body.style.overflow = "hidden"; // блокируем скролл
+        });
+      });
+
+      modalClose2.addEventListener("click", () => {
+        modal2.classList.remove("show");
+        modal2.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      });
+
+      modal2.addEventListener("click", (e) => {
+        if (e.target === modal) {
+          modal2.classList.remove("show");
+          modal2.setAttribute("aria-hidden", "true");
+          document.body.style.overflow = "";
+        }
+      });
+      const personModal = document.getElementById("personModal");
+      const personClose = document.getElementById("personClose");
+
+      const personPhoto = document.getElementById("personPhoto");
+      const personName = document.getElementById("personName");
+      const personRole = document.getElementById("personRole");
+
+      document.querySelectorAll(".rank").forEach((card) => {
+        card.addEventListener("click", () => {
+          personPhoto.src = card.dataset.img;
+          personName.textContent = card.dataset.name;
+          personRole.textContent = card.dataset.role;
+
+          personModal.classList.add("show");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      personClose.addEventListener("click", () => {
+        personModal.classList.remove("show");
+        document.body.style.overflow = "";
+      });
+      const burger = document.getElementById("burger");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const mobileClose = document.getElementById("mobileClose");
+
+      burger.addEventListener("click", () => {
+        mobileMenu.classList.add("open");
+        burger.setAttribute("aria-expanded", "true");
+        mobileMenu.setAttribute("aria-hidden", "false");
+      });
+
+      mobileClose.addEventListener("click", () => {
+        mobileMenu.classList.remove("open");
+        burger.setAttribute("aria-expanded", "false");
+        mobileMenu.setAttribute("aria-hidden", "true");
+      });
+    </script>
+  </body>
+</html>
